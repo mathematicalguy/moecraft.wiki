@@ -7,6 +7,7 @@
 * [Intellij Documentation / Support](https://www.jetbrains.com/idea/documentation/)
 * [Git](https://git-scm.com/doc)
 * [GitHub](https://docs.github.com/en)
+* [Minecraft By Example](https://github.com/TheGreyGhost/MinecraftByExample)
 
 ## Source Code to Other Mods (Examples)
 * [MagiksMostEvile (1.15.2)](https://github.com/GenElectrovise/MagiksMostEvile/tree/1.15.2)
