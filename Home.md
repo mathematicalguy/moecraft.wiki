@@ -1,1 +1,1 @@
-* [[Mod Development References]]
+* [[Mod Development References|References]]
