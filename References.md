@@ -11,5 +11,5 @@
 
 ## Source Code to Other Mods (Examples)
 * [MagiksMostEvile (1.15.2)](https://github.com/GenElectrovise/MagiksMostEvile/tree/1.15.2)
-
+* [RFUtilities](https://github.com/thebrightspark/RFUtilities)
 
